@@ -12,20 +12,19 @@
 </head>
 
 <body>
-    <!-- Header and Navigation -->
-    <header>
-        <div class="logo">JaiLuxe</div>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#">Shop</a>
-            <a href="#">Lookbook</a>
-            <a href="#about">About Us</a>
-            <a href="#">Size Guide &amp; FAQ</a>
-            <a href="#">Cart</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+<header class="site-header">
+    <a class="logo" href="index.html">JaiLuxe</a>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="lookbook.html">Lookbook</a>
+        <a href="index.html#about">About Us</a>
+        <a href="size-guide.html">Size Guide &amp; FAQ</a>
+        <a href="cart.html">Cart <span class="cart-count" aria-label="Items in cart">0</span></a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
 
     <main>
         <!-- Hero Section -->
@@ -34,7 +33,7 @@
                 <h1>Welcome to JaiLuxe</h1>
                 <p class="tagline">Dressing Dreams, Crafting Reality</p>
                 <p>Discover comfortable, stylish, and affordable pieces made for your everyday life.</p>
-                <a href="#" class="btn">Shop Now</a>
+                <a href="shop.html" class="btn">Shop Now</a>
             </div>
 
             <img src="images/hero-image.jpg" alt="JaiLuxe clothing collection">
@@ -68,16 +67,52 @@
                 </article>
             </div>
         </section>
+
+        <section class="home-featured">
+            <p class="eyebrow">LATEST PICKS</p>
+            <h2>Featured Collection &amp; New Arrivals</h2>
+            <p>Explore sample JaiLuxe styles selected for everyday comfort and confidence.</p>
+            <div class="home-featured-grid">
+                <article><h3>Everyday Comfort</h3><p>Simple pieces for your daily wardrobe.</p><a href="shop.html" class="text-link">Explore collection</a></article>
+                <article><h3>Modest Moments</h3><p>Comfortable and polished modest-inspired looks.</p><a href="lookbook.html" class="text-link">View lookbook</a></article>
+                <article><h3>Wardrobe Basics</h3><p>Versatile essentials that are easy to style.</p><a href="shop.html" class="text-link">Shop basics</a></article>
+            </div>
+        </section>
+        <section class="newsletter-section">
+            <h2>Join the JaiLuxe List</h2>
+            <p>Sign up to hear about new collections and special updates.</p>
+            <form id="newsletter-form" class="simple-form">
+                <label for="newsletter-email">Email address</label>
+                <div class="form-inline"><input type="email" id="newsletter-email" name="email" placeholder="Enter your email" required><button class="btn" type="submit">Sign Up</button></div>
+                <p id="newsletter-message" class="status-message" role="status" aria-live="polite"></p>
+                <p class="demo-note">Demo only: sign-ups are saved in this browser and are not sent to a mailing service.</p>
+            </form>
+        </section>
+        <section class="contact-section" id="contact-form-section">
+            <h2>Send Us a Message</h2>
+            <p>Have a question about a product, size, or order? Send JaiLuxe a message.</p>
+            <form id="contact-form" class="simple-form">
+                <label for="contact-name">Full name</label><input id="contact-name" name="name" type="text" required>
+                <label for="contact-email">Email address</label><input id="contact-email" name="email" type="email" required>
+                <label for="contact-topic">What is your question about?</label><select id="contact-topic" name="topic"><option>Product inquiry</option><option>Size and fit</option><option>Shipping and delivery</option><option>Returns and exchanges</option><option>Other</option></select>
+                <label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="4" required></textarea>
+                <button class="btn" type="submit">Send Message</button>
+                <p id="contact-message-status" class="status-message" role="status" aria-live="polite"></p>
+                <p class="demo-note">Demo only: the message is saved in this browser. Connect a real form service or backend before accepting customer inquiries.</p>
+            </form>
+        </section>
     </main>
 
-    <!-- Footer and Contact Details -->
-    <footer id="contact">
-        <h2>Contact</h2>
-        <p>Email: jailuxegmail.com</p>
-        <p>Phone: 09518051655</p>
-        <p>Instagram: @jailuxe</p>
-        <p class="copyright">&copy; 2026 JaiLuxe. Developed by Jairrah Ayuman.</p>
-    </footer>
+
+<footer id="contact">
+    <h2>Contact JaiLuxe</h2>
+    <p>Email: Add your official business email before publishing.</p>
+    <p>Phone: 09518051655</p>
+    <p>Instagram: <a href="https://www.instagram.com/jailuxe/" target="_blank" rel="noopener">@jailuxe</a></p>
+    <p class="copyright">&copy; 2026 JaiLuxe. Developed by Jairrah Ayuman.</p>
+</footer>
+
+<script src="js/forms.js" defer></script>
 </body>
 </html>
 

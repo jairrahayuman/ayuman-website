@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | JaiLuxe</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="js/cart.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <a class="logo" href="index.html">JaiLuxe</a>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="lookbook.html">Lookbook</a>
+        <a href="index.html#about">About Us</a>
+        <a href="size-guide.html">Size Guide &amp; FAQ</a>
+        <a href="cart.html">Cart <span class="cart-count" aria-label="Items in cart">0</span></a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-intro">
+        <p class="eyebrow">YOUR SELECTED PIECES</p>
+        <h1>Shopping Cart</h1>
+        <p>Review your items and adjust quantities before proceeding.</p>
+    </section>
+    <section class="cart-section">
+        <div id="cart-items" class="cart-items" aria-live="polite"></div>
+        <div class="cart-summary">
+            <p>Subtotal: <strong id="cart-subtotal">₱0.00</strong></p>
+            <a class="text-link" href="shop.html">Continue Shopping</a>
+        </div>
+        <section class="checkout-section">
+            <h2>Checkout Details</h2>
+            <p class="demo-note">School project demonstration only. This form does not send an order, collect payments, or connect to a bank or payment provider.</p>
+            <form id="checkout-form" class="simple-form">
+                <label for="buyer-name">Full name</label><input id="buyer-name" name="buyerName" required>
+                <label for="buyer-email">Email address</label><input id="buyer-email" name="buyerEmail" type="email" required>
+                <label for="buyer-phone">Mobile number</label><input id="buyer-phone" name="buyerPhone" type="tel" required>
+                <label for="buyer-address">Complete delivery address</label><textarea id="buyer-address" name="buyerAddress" rows="3" required></textarea>
+                <label for="payment-method">Preferred payment method</label>
+                <select id="payment-method" name="paymentMethod" required><option value="">Choose a payment method</option><option value="GCash">GCash</option><option value="Bank Transfer">Bank Transfer</option><option value="Cash on Delivery">Cash on Delivery (COD)</option></select>
+                <p id="payment-note" class="payment-note">Choose a payment method to view its demo instructions.</p>
+                <button class="btn" type="submit">Review Demo Order</button>
+                <p id="checkout-message" class="status-message" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </section>
+</main>
+
+<footer id="contact">
+    <h2>Contact JaiLuxe</h2>
+    <p>Email: Please use the contact form or add the official business email before launch.</p>
+    <p>Phone: 09518051655</p>
+    <p>Instagram: <a href="https://www.instagram.com/jailuxe/" target="_blank" rel="noopener">@jailuxe</a></p>
+    <p class="copyright">&copy; 2026 JaiLuxe. Developed by Jairrah Ayuman.</p>
+</footer>
+
+</body>
+</html>

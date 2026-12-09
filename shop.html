@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | JaiLuxe</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="js/shop.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <a class="logo" href="index.html">JaiLuxe</a>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="lookbook.html">Lookbook</a>
+        <a href="index.html#about">About Us</a>
+        <a href="size-guide.html">Size Guide &amp; FAQ</a>
+        <a href="cart.html">Cart <span class="cart-count" aria-label="Items in cart">0</span></a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-intro">
+        <p class="eyebrow">THE JAILUXE COLLECTION</p>
+        <h1>Find Your Everyday Style</h1>
+        <p>Explore comfortable, casual, and modest-inspired pieces for your wardrobe.</p>
+        <p class="demo-note">School project demo catalog: product names, photos, sizes, and prices are sample data and must be replaced or verified against actual JaiLuxe inventory.</p>
+    </section>
+    <section class="shop-section">
+        <div class="shop-toolbar">
+            <label for="category-filter">Filter by style:</label>
+            <select id="category-filter">
+                <option value="all">All styles</option>
+                <option value="casual">Casual</option>
+                <option value="modest">Modest</option>
+                <option value="basics">Basics</option>
+            </select>
+            <p id="product-count" aria-live="polite">4 products</p>
+        </div>
+        <div class="product-grid" id="product-grid">
+            <article class="product-card" data-category="casual">
+                <img src="images/everyday-comfort-top.jpg" alt="JaiLuxe casual everyday outfit">
+                <div class="product-info">
+                    <p class="product-category">CASUAL</p>
+                    <h2>Everyday Comfort Top</h2>
+                    <p class="product-description">An easy-to-style top for relaxed everyday outfits.</p>
+                    <p class="product-price" data-price="499">₱499.00</p>
+                    <label class="size-label">Choose size: <select class="product-size" aria-label="Choose size for Everyday Comfort Top"><option value="XS">XS</option><option value="S">S</option><option value="M" selected>M</option><option value="L">L</option><option value="XL">XL</option></select></label>
+                    <button class="btn add-to-cart" data-id="top-001" data-name="Everyday Comfort Top" data-price="499">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-category="modest">
+                <img src="images/modest-everyday-set.jpg" alt="JaiLuxe modest fashion outfit">
+                <div class="product-info">
+                    <p class="product-category">MODEST</p>
+                    <h2>Modest Everyday Set</h2>
+                    <p class="product-description">A coordinated look designed for comfortable, modest styling.</p>
+                    <p class="product-price" data-price="899">₱899.00</p>
+                    <label class="size-label">Choose size: <select class="product-size" aria-label="Choose size for Modest Everyday Set"><option value="XS">XS</option><option value="S">S</option><option value="M" selected>M</option><option value="L">L</option><option value="XL">XL</option></select></label>
+                    <button class="btn add-to-cart" data-id="set-002" data-name="Modest Everyday Set" data-price="899">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-category="basics">
+                <img src="images/classic-wardrobe-basic.jpg" alt="JaiLuxe wardrobe basic clothing">
+                <div class="product-info">
+                    <p class="product-category">BASICS</p>
+                    <h2>Classic Wardrobe Basic</h2>
+                    <p class="product-description">A versatile basic that pairs easily with different outfits.</p>
+                    <p class="product-price" data-price="399">₱399.00</p>
+                    <label class="size-label">Choose size: <select class="product-size" aria-label="Choose size for Classic Wardrobe Basic"><option value="XS">XS</option><option value="S">S</option><option value="M" selected>M</option><option value="L">L</option><option value="XL">XL</option></select></label>
+                    <button class="btn add-to-cart" data-id="basic-003" data-name="Classic Wardrobe Basic" data-price="399">Add to Cart</button>
+                </div>
+            </article>
+            <article class="product-card" data-category="casual">
+                <img src="images/relaxed-day-outfit.jpg" alt="JaiLuxe casual fashion piece">
+                <div class="product-info">
+                    <p class="product-category">CASUAL</p>
+                    <h2>Relaxed Day Outfit</h2>
+                    <p class="product-description">A laid-back outfit option for casual days and meet-ups.</p>
+                    <p class="product-price" data-price="749">₱749.00</p>
+                    <label class="size-label">Choose size: <select class="product-size" aria-label="Choose size for Relaxed Day Outfit"><option value="XS">XS</option><option value="S">S</option><option value="M" selected>M</option><option value="L">L</option><option value="XL">XL</option></select></label>
+                    <button class="btn add-to-cart" data-id="outfit-004" data-name="Relaxed Day Outfit" data-price="749">Add to Cart</button>
+                </div>
+            </article>
+        </div>
+        <p id="cart-message" class="status-message" role="status" aria-live="polite"></p>
+    </section>
+</main>
+
+<footer id="contact">
+    <h2>Contact JaiLuxe</h2>
+    <p>Email: Please use the contact form or add the official business email before launch.</p>
+    <p>Phone: 09518051655</p>
+    <p>Instagram: <a href="https://www.instagram.com/jailuxe/" target="_blank" rel="noopener">@jailuxe</a></p>
+    <p class="copyright">&copy; 2026 JaiLuxe. Developed by Jairrah Ayuman.</p>
+</footer>
+
+</body>
+</html>
